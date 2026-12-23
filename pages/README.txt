@@ -1,0 +1,1 @@
+The application pages are currently implemented as navigation sections in app.py to keep the starter project easy to run. You can split them into separate Streamlit pages later.
